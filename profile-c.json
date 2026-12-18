@@ -1668,75 +1668,86 @@
     {
       "name": "XJ + XHZ · 已验证频道",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/channels.m3u",
+      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/live/channels.m3u",
       "ua": "Mozilla/5.0",
-      "playerType": 2
+      "playerType": 2,
+      "_source": "assets/c/channels.m3u"
     },
     {
       "name": "自选 · IPv4频道",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/main/vendor/one/lib/ipv4.m3u"
+      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/live/lib-ipv4.m3u",
+      "_source": "vendor/one/lib/ipv4.m3u"
     },
     {
       "name": "自选 · 综合频道",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/main/vendor/one/lib/lvse.txt"
+      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/live/lib-lvse.txt",
+      "_source": "vendor/one/lib/lvse.txt"
     },
     {
       "name": "migu(优)",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/vendor/external/7cf5f79339b0/interfaceTXT.txt",
+      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/live/7cf5f79339b0-interfaceTXT.txt",
       "timeout": 10,
-      "playerType": 2
+      "playerType": 2,
+      "_source": "vendor/external/7cf5f79339b0/interfaceTXT.txt"
     },
     {
       "name": "migu720",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/vendor/external/2615dcf76d09/LiTV.m3u",
+      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/live/2615dcf76d09-LiTV.m3u",
       "playerType": 2,
-      "timeout": 10
+      "timeout": 10,
+      "_source": "vendor/external/2615dcf76d09/LiTV.m3u"
     },
     {
       "name": "iTV",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/vendor/external/92e9fde3dde9/Internet_iTV.m3u",
+      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/live/92e9fde3dde9-Internet_iTV.m3u",
       "playerType": 2,
-      "timeout": 10
+      "timeout": 10,
+      "_source": "vendor/external/92e9fde3dde9/Internet_iTV.m3u"
     },
     {
       "name": "ZBDS",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/vendor/external/4a83ea463e6a/iptv4.txt",
+      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/live/4a83ea463e6a-iptv4.txt",
       "timeout": 10,
-      "playerType": 2
+      "playerType": 2,
+      "_source": "vendor/external/4a83ea463e6a/iptv4.txt"
     },
     {
       "name": "D佬直播",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/main/vendor/external/c0d0d9cf2328/gggg.nzk.txt",
+      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/live/c0d0d9cf2328-gggg.nzk.txt",
       "timeout": 10,
-      "playerType": 2
+      "playerType": 2,
+      "_source": "vendor/external/c0d0d9cf2328/gggg.nzk.txt"
     },
     {
       "name": "范明明(IPV6)",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/main/vendor/external/7d6a4531644c/ipv6.m3u",
+      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/live/7d6a4531644c-ipv6.m3u",
       "playerType": 2,
-      "timeout": 10
+      "timeout": 10,
+      "_source": "vendor/external/7d6a4531644c/ipv6.m3u"
     },
     {
       "name": "简单TV",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/main/vendor/external/c5edfeb6a943/tv.txt",
+      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/live/c5edfeb6a943-tv.txt",
       "timeout": 10,
-      "playerType": 2
+      "playerType": 2,
+      "_source": "vendor/external/c5edfeb6a943/tv.txt"
     },
     {
       "name": "GitHub · 11月21日验证线路",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/github-live-20261121.m3u",
+      "url": "https://raw.githubusercontent.com/Willardzsw/personal-assets/source/xiongjian83/assets/c/live/github-live-20261121.m3u",
       "ua": "Mozilla/5.0",
-      "playerType": 2
+      "playerType": 2,
+      "_source": "assets/c/github-live-20261121.m3u"
     }
   ],
   "parses": [

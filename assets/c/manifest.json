@@ -2,7 +2,7 @@
   "files": [
     {
       "path": "profile-c.json",
-      "sha256": "8e2e54879351de5faa89fb6119d260b6ddbea4eaa27f376945021a96a5a164be"
+      "sha256": "2d896094824beebb3853fe3d277a85e9ea289836582457f24c9f3dc12464fdea"
     },
     {
       "path": "profiles.json",
@@ -22,7 +22,7 @@
     },
     {
       "path": "PROFILE-C.md",
-      "sha256": "7664d1b166200ad2888ab53d49d069d4a17ef2b5d97887016b2fea2d00e6a666"
+      "sha256": "c2d96aa3320533f3bc46780d39a15d3f5239acb0c3a39127c5b5b3a7e959a8a7"
     },
     {
       "path": "assets/c/merge-a-audit.json",
@@ -37,16 +37,8 @@
       "sha256": "36a7d8508acffe2c800280fffbbc72ad8660ff6f21454f9e935c3773c2380f5a"
     },
     {
-      "path": "tools/audit_nbyy.py",
-      "sha256": "a61367eb475bd42aac8c7230123d0616ad831cfbe755d4cadb43844fd3de845e"
-    },
-    {
       "path": "assets/c/source-health-20261101.json",
       "sha256": "aeaaa0ffe400cd9f99bc3d03185104dfea14076df03f1ff38039d836f05bbb71"
-    },
-    {
-      "path": "tools/verify.py",
-      "sha256": "542239ad438db27500dd6a72c755028832cf810ea87d520d019eacdf842fa274"
     },
     {
       "path": "assets/c/github-live-20261121.m3u",
@@ -55,6 +47,70 @@
     {
       "path": "assets/c/github-sources-20261121.json",
       "sha256": "f9436c30b401e3c11e06fb76259fb88389077cdef66b4847c32ac74a8833aced"
+    },
+    {
+      "path": "assets/c/health.json",
+      "sha256": "80265f9ff899bd5441588dc2619b4ec3b53c9dc0a2f95147d03dc8d8d4e6d914"
+    },
+    {
+      "path": "assets/c/live/2615dcf76d09-LiTV.m3u",
+      "sha256": "ce9dee04dbe0e562ec27cb08d5943612ccac30b1452bf94e0ad625b448c63d08"
+    },
+    {
+      "path": "assets/c/live/4a83ea463e6a-iptv4.txt",
+      "sha256": "a8d6f079f49e2de9c87b6efcc24d8157d0689c5351124e89200ced4b1788a79c"
+    },
+    {
+      "path": "assets/c/live/7cf5f79339b0-interfaceTXT.txt",
+      "sha256": "7925178d8726d569538df8a3a6d067da7f3289554327fce4f6031a32998f8221"
+    },
+    {
+      "path": "assets/c/live/7d6a4531644c-ipv6.m3u",
+      "sha256": "1ba39f9b9decf54a9b5f1fa3d3d1edebbebfad9ac0828310d921e31f30e626df"
+    },
+    {
+      "path": "assets/c/live/92e9fde3dde9-Internet_iTV.m3u",
+      "sha256": "94eddd60d2e42269734086745e827e82821b262676b29d818866801d4774b675"
+    },
+    {
+      "path": "assets/c/live/c0d0d9cf2328-gggg.nzk.txt",
+      "sha256": "4926fad8559f12959fea9358f73ce16a3696565f7fec57c99a4e895826ccc108"
+    },
+    {
+      "path": "assets/c/live/c5edfeb6a943-tv.txt",
+      "sha256": "415ea68796803ca1a2b0b76e82b6d28aa2609cb898abbcd104cac3ccee408fd7"
+    },
+    {
+      "path": "assets/c/live/channels.m3u",
+      "sha256": "0705b1eb6b538338b07b3bffe0fa1237212dc2ae0a48f1e17cf476bbde008a47"
+    },
+    {
+      "path": "assets/c/live/github-live-20261121.m3u",
+      "sha256": "a570a22c4451997b04bec67c81fa84fcee652db395dec3b2454255831b4854d6"
+    },
+    {
+      "path": "assets/c/live/lib-ipv4.m3u",
+      "sha256": "c545941220581572d166998745e8fad4243f91296982c01907e708965d376205"
+    },
+    {
+      "path": "assets/c/live/lib-lvse.txt",
+      "sha256": "03bad7f4235bea4697b31925716f2ca87ac5ce795599313dc333f04cb0c15c10"
+    },
+    {
+      "path": "assets/c/retired.json",
+      "sha256": "87a51f50deacdde21b8ab9ba5011ef3b50701d84bca0fde6091bb3d9fbb8dce8"
+    },
+    {
+      "path": "tools/c_update.py",
+      "sha256": "baf431500fadd75c81c02baf726b6a9462035a65f19ff18f0df65c46caadcfa0"
+    },
+    {
+      "path": "vendor/one/py/dsystv.py",
+      "sha256": "97bab20920c5f7f56bdba3acc22129b991a090a13071f1cbc9ade81fb9f5ad10"
+    },
+    {
+      "path": "vendor/one/py/可可影视.py",
+      "sha256": "7ae8cd509b4109293aabccc6dcf18ebfcc9854f43fec821c876fdcfc87f8f3ca"
     }
   ]
 }

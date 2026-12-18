@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-18",
+  "rule": "连续两轮明确失败且相隔>=7天；失效原因限 empty_playlist、http_400、http_404、http_410、not_media、segment_http_404",
+  "note": "原始清单未修改；条目恢复后下一轮 build 会自动回到 C。",
+  "entries": [
+    {
+      "list": "assets/c/channels.m3u",
+      "name": "蚂蚱影视",
+      "group": "斗鱼-精选",
+      "host": "epg.112114.xyz",
+      "key": "3f7543e80f5bed2f9b73f5555675cd54e2d2c6394cee5a792c7e05901a87e0f8",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "not_media"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "not_media"
+        ]
+      ]
+    },
+    {
+      "list": "assets/c/channels.m3u",
+      "name": "电影解说15",
+      "group": "电影轮播",
+      "host": "epg.112114.xyz",
+      "key": "9190cb34ac6f3c80960831cb4e080774302dd42a85ff7d9e9f9400bdcaddbade",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "not_media"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "not_media"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/one/lib/ipv4.m3u",
+      "name": "东莞生活资讯",
+      "group": "☘️广东频道",
+      "host": "stream.sun0769.com",
+      "key": "346a7a50c092059525312a2734723a1a3711ec94ae6b505621f2eb0b0017f4df",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/one/lib/lvse.txt",
+      "name": "林俊杰经典合集",
+      "group": "音乐直播",
+      "host": "txmov2.a.kwimgs.com",
+      "key": "f54ffef3b908bde698555053fcd03f51a62918f0ba1c80deb17df3e25b633b45",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/one/lib/lvse.txt",
+      "name": "ipanda",
+      "group": "大杂烩直播",
+      "host": "gcwbndali.v.myalicdn.com",
+      "key": "73ab1e9bf3b3973bb3507919a67c0055e8d30c7f9883738edd667a4ea1ce2303",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/one/lib/lvse.txt",
+      "name": "Deluxe Lounge HD",
+      "group": "大杂烩直播",
+      "host": "d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com",
+      "key": "0865ebfbca5992a5cb7e4ccb2768b94636b6229f4366ed5ffdc0ce640c3142ab",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/external/2615dcf76d09/LiTV.m3u",
+      "name": "熊猫直播",
+      "group": "央视频道",
+      "host": "gcwbndali.v.myalicdn.com",
+      "key": "73ab1e9bf3b3973bb3507919a67c0055e8d30c7f9883738edd667a4ea1ce2303",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/external/2615dcf76d09/LiTV.m3u",
+      "name": "东方卫视",
+      "group": "卫视频道",
+      "host": "txmov2.a.kwimgs.com",
+      "key": "97294f82f9776b91b67718bf712d985d88602ed90ce98556d3593595bbf1cfbc",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/external/2615dcf76d09/LiTV.m3u",
+      "name": "东莞生活资讯",
+      "group": "广东频道",
+      "host": "stream.sun0769.com",
+      "key": "346a7a50c092059525312a2734723a1a3711ec94ae6b505621f2eb0b0017f4df",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/external/92e9fde3dde9/Internet_iTV.m3u",
+      "name": "东方卫视",
+      "group": "📡卫视频道",
+      "host": "txmov2.a.kwimgs.com",
+      "key": "97294f82f9776b91b67718bf712d985d88602ed90ce98556d3593595bbf1cfbc",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/external/4a83ea463e6a/iptv4.txt",
+      "name": "熊猫直播",
+      "group": "央视频道",
+      "host": "gcwbndali.v.myalicdn.com",
+      "key": "73ab1e9bf3b3973bb3507919a67c0055e8d30c7f9883738edd667a4ea1ce2303",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/external/4a83ea463e6a/iptv4.txt",
+      "name": "东方卫视",
+      "group": "卫视频道",
+      "host": "txmov2.a.kwimgs.com",
+      "key": "97294f82f9776b91b67718bf712d985d88602ed90ce98556d3593595bbf1cfbc",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/external/4a83ea463e6a/iptv4.txt",
+      "name": "东方卫视",
+      "group": "卫视频道",
+      "host": "txmov2.a.kwimgs.com",
+      "key": "97294f82f9776b91b67718bf712d985d88602ed90ce98556d3593595bbf1cfbc",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/external/4a83ea463e6a/iptv4.txt",
+      "name": "东莞生活资讯",
+      "group": "地方频道",
+      "host": "stream.sun0769.com",
+      "key": "346a7a50c092059525312a2734723a1a3711ec94ae6b505621f2eb0b0017f4df",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    },
+    {
+      "list": "vendor/external/c5edfeb6a943/tv.txt",
+      "name": "民視第一台",
+      "group": "台灣",
+      "host": "74.91.26.218",
+      "key": "073c9c52aa7d95b257828ea8e9138138ab837c4d3a4bb25f6eaadf155f1fc80a",
+      "history": [
+        [
+          "2026-11-21",
+          "failed",
+          "http_404"
+        ],
+        [
+          "2026-12-18",
+          "failed",
+          "http_404"
+        ]
+      ]
+    }
+  ]
+}
